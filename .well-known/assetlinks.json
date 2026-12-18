@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "in.funlearn.app",
+    "sha256_cert_fingerprints": ["36:00:46:B2:A5:5F:0C:5A:5A:6F:60:28:93:EE:A5:38:D4:8F:FA:9C:42:7B:37:2E:C9:D1:FD:99:24:6A:E7:4C"]
+  }
+}]
