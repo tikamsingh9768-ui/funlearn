@@ -32,6 +32,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .logo span:nth-child(1){color:var(--pink)}.logo span:nth-child(2){color:var(--orange)}.logo span:nth-child(3){color:var(--yellow)}
 .logo span:nth-child(4){color:var(--green)}.logo span:nth-child(5){color:var(--blue)}.logo span:nth-child(6){color:var(--purple)}
 .logo span:nth-child(7){color:var(--pink)}
+nav .logo{display:flex;align-items:center;gap:10px}nav .logo img{border-radius:12px;display:block}nav .logo span.fun{color:var(--pink)}nav .logo span.lrn{color:var(--blue)}
 .navlinks{display:flex;gap:26px;align-items:center}
 .navlinks a{text-decoration:none;font-weight:800;color:var(--soft)}
 .navlinks a:hover{color:var(--pink)}
@@ -152,7 +153,7 @@ footer .logo{font-size:1.5rem}
 
 <nav>
   <div class="wrap">
-    <a href="#" class="logo" aria-label="FunLearn home"><span>F</span><span>u</span><span>n</span><span>L</span><span>e</span><span>a</span><span>rn</span></a>
+    <a href="#" class="logo" aria-label="FunLearn home"><img src="/logo-mark.png" alt="" width="44" height="44"><span class="fun">Fun</span><span class="lrn">Learn</span></a>
     <div class="navlinks">
       <a href="#subjects">Learn</a>
       <a href="#games">Games</a>
@@ -281,7 +282,7 @@ footer .logo{font-size:1.5rem}
 
 <footer>
   <div class="logo"><span style="color:var(--pink)">Fun</span><span style="color:var(--blue)">Learn</span></div>
-  <p>© <span id="yr"></span> funlearn.in · Learning through play</p>
+  <p>© <span id="yr"></span> funlearn.in · Learning through play · <a href="/privacy.html">Privacy policy</a></p>
 </footer>
 
 <script>
